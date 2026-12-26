@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Java · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>SOFTWARE ENGINEER AND DATA ANALYST OR BUSSINESS ANALYST</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>39 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>166 contributions · 43 active days</p></td>
 </tr>
