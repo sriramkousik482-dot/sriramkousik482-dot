@@ -3,9 +3,9 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · sriramkousik482-dot</sub></p>
+<p><sub>RECRUITER SIGNAL BRIEF · sriramkousik sripathi</sub></p>
 <h1>sriramkousik482-dot</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Software Enginner & Data analyst</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
